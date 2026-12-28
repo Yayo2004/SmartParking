@@ -1,0 +1,19 @@
+# Configuration locale contenant le mot de passe MySQL
+db.properties
+
+# Sorties de compilation
+out/
+target/
+sources.txt
+
+# Fichiers IDE temporaires / systeme
+.idea/workspace.xml
+.idea/shelf/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# Documents locaux (rapport et guide de presentation non publies sur GitHub)
+docs/
+presentation/

@@ -1,0 +1,26 @@
+package smartparking.dao;
+
+import java.sql.SQLException;
+import java.util.List;
+import java.util.Optional;
+
+/**
+ * Interface generique CRUD (Q7).
+ *
+ * @param <T>  le type de l'entite persistee (Parking, Place, Vehicule, Stationnement)
+ * @param <ID> le type de l'identifiant primaire (ici Integer)
+ *
+ * Note : l'implementation est realisee par des DAO en JDBC pur (SQL explicite),
+ * sans ORM, sans Hibernate/JPA et sans reflexion.
+ */
+public interface Repository<T, ID> {
+    void save(T entity) throws SQLException;
+
+    Optional<T> findById(ID id) throws SQLException;
+
+    List<T> findAll() throws SQLException;
+
+    void update(T entity) throws SQLException;
+
+    void delete(ID id) throws SQLException;
+}

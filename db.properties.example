@@ -1,0 +1,5 @@
+# Copier ce fichier en "db.properties" (a la racine du projet) et adapter les valeurs.
+# Aucun identifiant n'est code en dur dans les classes metier (Q6).
+db.url=jdbc:mysql://localhost:3306/smartparking?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+db.user=root
+db.password=
